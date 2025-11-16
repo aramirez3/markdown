@@ -1,2 +1,3 @@
-# markdown
-Markdown parser for Go
+# Markdown
+
+Markdown → HTML Interpreter for Go.
